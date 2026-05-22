@@ -78,7 +78,7 @@ This assignment is divided into two parts:
    ```
 2. Open the desired notebook in Jupyter or Google Colab.
 3. Run the cells sequentially.
-4. For module 2, install dependencies such as `torch`, `torchvision`, `Pillow`, `matplotlib`, and `numpy` if running locally.
+4. For module 2, required dependencies are `torch`, `torchvision`, `Pillow`, `matplotlib`, and `numpy` if running locally.
 
 ---
 
@@ -100,4 +100,4 @@ This assignment is divided into two parts:
 
 ## Credits
 
-Developed for the Image Processing and Computer Vision coursework by the University of Bologna (Unibo) team.
+Developed for the Image Processing and Computer Vision coursework by the University of Bologna (Unibo).
